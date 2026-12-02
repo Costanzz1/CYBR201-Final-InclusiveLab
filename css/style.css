@@ -8,9 +8,6 @@
   --text: #28323c;
   --gray: #6b7280;
   --border: #d8e1e8;
-  --white: #ffffff;
-  --radius: 10px;
-  --page-width: 1050px;
 }
 
 * {
@@ -19,7 +16,6 @@
 
 body {
   margin: 0;
-  background: var(--white);
   color: var(--text);
   font-family: Verdana, Geneva, sans-serif;
   line-height: 1.6;
@@ -27,7 +23,6 @@ body {
 
 .container {
   max-width: var(--page-width);
-  margin: 0 auto;
   padding: 0 20px;
 }
 
@@ -44,8 +39,7 @@ a:hover {
   color: var(--navy-dark);
 }
 
-/* Header */
-
+/* Starting header here*/
 .site-header {
   background-color: var(--navy-dark);
   border-bottom: 2px solid var(--teal);
@@ -201,7 +195,6 @@ a:hover {
   border: 1px solid var(--border);
   border-radius: var(--radius);
   padding: 20px;
-  text-align: center;
 }
 
 .avatar {
@@ -247,7 +240,7 @@ a:hover {
   font-weight: bold;
 }
 
-/* Buttons */
+/* Block for the clickable buttons */
 
 .btn {
   display: inline-block;
@@ -265,7 +258,7 @@ a:hover {
   color: white;
 }
 
-/* Footer */
+/* Someone can add footer here */
 
 .site-footer {
   background: var(--navy-dark);
@@ -284,26 +277,7 @@ a:hover {
   color: white;
 }
 
-/* Mobile */
-
-@media (max-width: 640px) {
-
-  .site-header .container,
-  .site-footer .container {
-    flex-direction: column;
-    text-align: center;
-  }
 
   .banner {
     padding: 45px 0;
-  }
-
-  .section {
-    padding: 40px 0;
-  }
-
-  .cards,
-  .people {
-    grid-template-columns: 1fr;
-  }
 }
