@@ -1,6 +1,6 @@
 # CYBR201-Final-InclusiveLab
 
-New link guys make sure we are checking our changes with the new link not the old 
+New link make sure we are checking our changes with the new link not the old 
 https://costanzz1.github.io/CYBR201-Final-InclusiveLab/index.html
 
 Final Project for CYBR201
