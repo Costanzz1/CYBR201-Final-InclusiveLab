@@ -1,4 +1,4 @@
-/* Main stylesheet cquick changes from last REPO */
+/* Main stylesheet */
 
 :root {
   --primary: #1f4e79;
@@ -289,4 +289,22 @@ a:hover {
 
 /* Mobile */
 
-@media (
+@media (max-width: 640px) {
+  .site-header .container,
+  .site-footer .container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .banner {
+    padding: 40px 0;
+  }
+
+  .banner h1 {
+    font-size: 2.2rem;
+  }
+
+  .section {
+    padding: 40px 0;
+  }
+}
