@@ -7,7 +7,7 @@ Final Project for CYBR201
 New GitHub hosting page
 
 # Project Overview 
-This is the website for the Inclusive Lab that you have on Brightspace. The site provides all information about the Lab - Misson, Research, People, Contact
+This is the website for the Inclusive Lab Final.
 
 We broken it down into a few different pages
 - Home
